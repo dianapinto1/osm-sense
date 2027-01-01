@@ -1,0 +1,52 @@
+{
+  "title": "OSM Sense",
+  "upload_type": "software",
+  "description": "<p><strong>Español</strong></p><p>OSM Sense es una aplicación web accesible que explica en lenguaje natural los datos de OpenStreetMap de un barrio. Descarga puntos de interés y vías peatonales mediante la API Overpass, los clasifica por categorías, calcula distancias e identifica datos faltantes de accesibilidad. Un modelo de lenguaje, servido por un Cloudflare Worker con Groq, responde preguntas en el contexto de esos datos e indica qué información no tiene el mapa. La interfaz incluye un mapa con Leaflet, lectura en voz alta, dictado, alto contraste, letra grande, modo sencillo y una lista de lugares. Las observaciones de las personas se convierten en borradores de notas para OpenStreetMap, que la aplicación nunca publica por sí misma. El prototipo, presentado en State of the Map Latam 2026, usa como zona piloto El Tintal, Calandaima y Tintal Norte (Kennedy, Bogotá).</p><p><strong>English</strong></p><p>OSM Sense is an accessible web application that explains OpenStreetMap data about a neighborhood in natural language. It downloads points of interest and pedestrian paths through the Overpass API, classifies them into categories, calculates distances and identifies missing accessibility data. A language model, served by a Cloudflare Worker using Groq, answers questions based on this data and states what information the map lacks. The interface includes a Leaflet map, text-to-speech, voice dictation, high contrast, large text, a simple mode and a list of places. Users' observations become draft OpenStreetMap notes, which the application never publishes on its own. The prototype, presented at State of the Map Latam 2026, uses El Tintal, Calandaima and Tintal Norte (Kennedy, Bogotá) as its pilot area.</p>",
+  "creators": [
+    {
+      "name": "Pinto Culma, Diana Ximena",
+      "affiliation": "Universidad Distrital Francisco José de Caldas"
+    },
+    {
+      "name": "Alarcón Manrique, Brian Santiago",
+      "affiliation": "Universidad Distrital Francisco José de Caldas"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "version": "0.1.0",
+  "keywords": [
+    "OSM Sense",
+    "OpenStreetMap",
+    "accesibilidad",
+    "accessibility",
+    "inteligencia artificial",
+    "artificial intelligence",
+    "modelos de lenguaje",
+    "large language models",
+    "lenguaje natural",
+    "natural language",
+    "calidad de datos geoespaciales",
+    "geospatial data quality",
+    "cartografía colaborativa",
+    "collaborative mapping",
+    "Python",
+    "JavaScript",
+    "Leaflet",
+    "Cloudflare Workers",
+    "Bogotá"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://pretalx.cienciaenmexico.com/sotmlatam2026/talk/AGM79M/",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "presentation"
+    },
+    {
+      "identifier": "https://dianapinto1.github.io/osm-sense/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
