@@ -1,4 +1,4 @@
-4"""
+"""
 OSM Sense – punto de entrada principal
 =======================================
 Ejecuta:  python main.py
